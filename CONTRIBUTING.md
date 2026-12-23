@@ -26,6 +26,7 @@ Load the extension unpacked via `chrome://extensions` (or `brave://extensions` /
    npm run format:check   # Prettier (npm run format to fix)
    npm run lint           # ESLint  (npm run lint:fix to fix)
    npm run typecheck      # tsc --noEmit
+   npm test               # Vitest unit tests
    npm run build:extension
    ```
 
